@@ -1,0 +1,14 @@
+# podaci (preuzimaju se skriptom scripts/download_data.py)
+data/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
